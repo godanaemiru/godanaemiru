@@ -78,32 +78,32 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 1,467 Contributions in the Year 2026
+> 🏆 1,485 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 53 Public Repositories 
+> 📜 54 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5243 commits        ██████░░░░░░░░░░░░░░░░░░░   23.89 % 
-🌆 Daytime                14326 commits       ████████████████░░░░░░░░░   65.28 % 
-🌃 Evening                1604 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
-🌙 Night                  771 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+🌞 Morning                5247 commits        ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
+🌆 Daytime                14339 commits       ████████████████░░░░░░░░░   65.26 % 
+🌃 Evening                1609 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+🌙 Night                  778 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   5117 commits        ██████░░░░░░░░░░░░░░░░░░░   23.32 % 
-Tuesday                  4710 commits        █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
-Wednesday                3601 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
-Thursday                 5882 commits        ███████░░░░░░░░░░░░░░░░░░   26.80 % 
-Friday                   2262 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Saturday                 253 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
-Sunday                   119 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+Monday                   5119 commits        ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
+Tuesday                  4710 commits        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
+Wednesday                3607 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
+Thursday                 5886 commits        ███████░░░░░░░░░░░░░░░░░░   26.79 % 
+Friday                   2262 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
+Saturday                 265 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+Sunday                   124 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 
 
@@ -111,25 +111,26 @@ Sunday                   119 commits         ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs 21 mins       ██████████████░░░░░░░░░░░   57.38 % 
-TypeScript               1 hr 45 mins        ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Other                    5 hrs 53 mins       ████████████████░░░░░░░░░   64.60 % 
+TypeScript               1 hr 45 mins        █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+Markdown                 48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
+Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 59 mins       ████████████████████░░░░░   78.92 % 
-Codex Vscode             1 hr 22 mins        █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
-VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+Claude Code              5 hrs 59 mins       ████████████████░░░░░░░░░   65.55 % 
+VS Code                  1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   18.55 % 
+Codex Vscode             1 hr 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
 
 🐱‍💻 Projects: 
-soundwave                7 hrs 21 mins       ████████████████████████░   97.01 % 
-referenced-chatgpt-conver13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+soundwave                7 hrs 26 mins       ████████████████████░░░░░   81.50 % 
+do                       1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
+referenced-chatgpt-conver13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 💻 Operating System: 
-Windows                  7 hrs 34 mins       █████████████████████████   100.00 % 
+Windows                  9 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 28/11/2026 06:47:51 UTC
+ Last Updated on 29/11/2026 06:06:53 UTC
 <!--END_SECTION:waka-->
