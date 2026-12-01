@@ -72,7 +72,7 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-334%20hrs%207%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-19-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -89,21 +89,21 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5254 commits        ██████░░░░░░░░░░░░░░░░░░░   23.90 % 
-🌆 Daytime                14345 commits       ████████████████░░░░░░░░░   65.25 % 
-🌃 Evening                1609 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-🌙 Night                  778 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+🌞 Morning                5440 commits        ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
+🌆 Daytime                14870 commits       ████████████████░░░░░░░░░   65.39 % 
+🌃 Evening                1645 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
+🌙 Night                  786 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   5119 commits        ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
-Tuesday                  4710 commits        █████░░░░░░░░░░░░░░░░░░░░   21.42 % 
-Wednesday                3607 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
-Thursday                 5886 commits        ███████░░░░░░░░░░░░░░░░░░   26.77 % 
-Friday                   2262 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-Saturday                 265 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
-Sunday                   137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+Monday                   5287 commits        ██████░░░░░░░░░░░░░░░░░░░   23.25 % 
+Tuesday                  4889 commits        █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
+Wednesday                3700 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
+Thursday                 6122 commits        ███████░░░░░░░░░░░░░░░░░░   26.92 % 
+Friday                   2336 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+Saturday                 269 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Sunday                   138 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 ```
 
 
@@ -111,25 +111,23 @@ Sunday                   137 commits         ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs 25 mins       ██████████████░░░░░░░░░░░   57.81 % 
-TypeScript               1 hr 45 mins        ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
-JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+Other                    3 hrs 25 mins       ███████████████████░░░░░░   77.38 % 
+Markdown                 41 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
+Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+TypeScript               6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 59 mins       ████████████████████░░░░░   78.13 % 
-Codex Vscode             1 hr 27 mins        █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
-VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+Claude Code              2 hrs 58 mins       █████████████████░░░░░░░░   67.18 % 
+Codex Vscode             1 hr 20 mins        ████████░░░░░░░░░░░░░░░░░   30.35 % 
+VS Code                  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 
 🐱‍💻 Projects: 
-soundwave                7 hrs 26 mins       ████████████████████████░   97.13 % 
-referenced-chatgpt-conver13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
+soundwave                4 hrs 26 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  7 hrs 39 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 30/11/2026 06:49:12 UTC
+ Last Updated on 01/12/2026 14:54:06 UTC
 <!--END_SECTION:waka-->
