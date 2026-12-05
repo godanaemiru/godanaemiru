@@ -70,15 +70,15 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 ### ⏱️ Coding Timeline
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-334%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-334%20hrs%2024%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 1,499 Contributions in the Year 2026
+> 🏆 1,500 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -89,21 +89,21 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5440 commits        ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
-🌆 Daytime                14870 commits       ████████████████░░░░░░░░░   65.39 % 
-🌃 Evening                1646 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
-🌙 Night                  786 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+🌞 Morning                5312 commits        ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
+🌆 Daytime                14481 commits       ████████████████░░░░░░░░░   65.30 % 
+🌃 Evening                1610 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+🌙 Night                  772 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   5287 commits        ██████░░░░░░░░░░░░░░░░░░░   23.25 % 
-Tuesday                  4889 commits        █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Wednesday                3700 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
-Thursday                 6123 commits        ███████░░░░░░░░░░░░░░░░░░   26.92 % 
-Friday                   2336 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-Saturday                 269 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Sunday                   138 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Monday                   5193 commits        ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
+Tuesday                  4750 commits        █████░░░░░░░░░░░░░░░░░░░░   21.42 % 
+Wednesday                3589 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Thursday                 5975 commits        ███████░░░░░░░░░░░░░░░░░░   26.94 % 
+Friday                   2266 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+Saturday                 265 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Sunday                   137 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 ```
 
 
@@ -111,18 +111,26 @@ Sunday                   138 commits         ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    6 hrs               ████████████████████████░   95.05 % 
+Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+JavaScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔥 Editors: 
-Codex Vscode             0 secs              █████████████████████████   100.00 % 
+Claude Code              6 hrs 3 mins        ████████████████████████░   95.61 % 
+Codex Vscode             16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+soundwave                6 hrs               ████████████████████████░   94.95 % 
+referenced-chatgpt-conver16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+davinci-resolve-mcp      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  6 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 04/12/2026 00:12:56 UTC
+ Last Updated on 05/12/2026 06:34:24 UTC
 <!--END_SECTION:waka-->
