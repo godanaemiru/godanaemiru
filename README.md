@@ -70,7 +70,7 @@ I am a software developer from Uganda.  I am interested in, write about and deve
 ### ⏱️ Coding Timeline
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-339%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-342%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -111,28 +111,28 @@ Sunday                   137 commits         ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 52 mins        ████████░░░░░░░░░░░░░░░░░   32.68 % 
-Markdown                 1 hr 23 mins        ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
-Other                    1 hr 16 mins        ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
-HTML                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+TypeScript               2 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   33.28 % 
+Python                   1 hr 35 mins        ██████░░░░░░░░░░░░░░░░░░░   25.06 % 
+Other                    1 hr 21 mins        █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+Markdown                 55 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+SQL                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 🔥 Editors: 
-Claude Code              5 hrs               ██████████████████████░░░   87.22 % 
-VS Code                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
-Codex Vscode             20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
+Claude Code              5 hrs 44 mins       ███████████████████████░░   90.86 % 
+Codex Vscode             20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+VS Code                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
 
 🐱‍💻 Projects: 
-kolaborate-monorepo      3 hrs 14 mins       ██████████████░░░░░░░░░░░   56.25 % 
-soundwave                1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
-scratch-2026-12-12-e2987e22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-referenced-chatgpt-conver20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-autoxpress               11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+kolaborate-monorepo      2 hrs               ████████░░░░░░░░░░░░░░░░░   31.77 % 
+dev                      1 hr 53 mins        ███████░░░░░░░░░░░░░░░░░░   29.86 % 
+soundwave                1 hr 4 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
+autoxpress               28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
+scratch-2026-12-12-e2987e22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
 
 💻 Operating System: 
-Windows                  5 hrs 45 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 15/12/2026 18:48:59 UTC
+ Last Updated on 16/12/2026 11:21:08 UTC
 <!--END_SECTION:waka-->
